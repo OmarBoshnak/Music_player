@@ -1,5 +1,6 @@
 import UIKit
 import React
+import RNBootSplash
 import React_RCTAppDelegate
 import ReactAppDependencyProvider
 
@@ -28,7 +29,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
       in: window,
       launchOptions: launchOptions
     )
-
+    
     return true
   }
 }
@@ -45,4 +46,11 @@ class ReactNativeDelegate: RCTDefaultReactNativeFactoryDelegate {
     Bundle.main.url(forResource: "main", withExtension: "jsbundle")
 #endif
   }
+  
+  override func customize(_ rootView: RCTRootView) {
+    super.customize(rootView)
+    // "BootSplash" هو اسم الـ storyboard اللي اتولد من أمر generate
+    RNBootSplash.initWithStoryboard("BootSplash", rootView: rootView)
+  }
+
 }
