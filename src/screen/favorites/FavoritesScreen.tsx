@@ -1,5 +1,5 @@
 import { ScrollView, View } from 'react-native';
-import { defaultStyles } from '../../styles /defaultStyles.tsx';
+import { defaultStyles } from '../../styles/defaultStyles.tsx';
 import TrackList from '../../component/TrackList.tsx';
 import { useNavigationSearch } from '../../hooks/useNavigationSearch.tsx';
 import { useMemo } from 'react';
