@@ -1,6 +1,6 @@
 import { FlatList, FlatListProps, Image, Text, View } from 'react-native';
 import TrackListItem from './TrackListItem.tsx';
-import { utilsStyles } from '../styles /defaultStyles.tsx';
+import { utilsStyles } from '../styles/defaultStyles.tsx';
 import { horizontalScale, verticalScale } from '../utils/Scale.ts';
 import TrackPlayer, { Track } from 'react-native-track-player';
 import { unknownTrackImageUrl } from '../constants/Images.ts';

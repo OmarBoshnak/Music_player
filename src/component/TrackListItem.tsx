@@ -1,7 +1,7 @@
 import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { unknownTrackImageUrl } from '../constants/Images.ts';
 import { horizontalScale, verticalScale } from '../utils/Scale.ts';
-import { defaultStyles } from '../styles /defaultStyles.tsx';
+import { defaultStyles } from '../styles/defaultStyles.tsx';
 import { colors } from '../constants/Tokens.ts';
 import { Track, useActiveTrack, useIsPlaying } from 'react-native-track-player';
 import Entypo from '@react-native-vector-icons/entypo';

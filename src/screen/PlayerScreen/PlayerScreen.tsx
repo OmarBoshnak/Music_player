@@ -1,5 +1,5 @@
 import { ActivityIndicator, Image, StyleSheet, Text, View } from 'react-native';
-import { defaultStyles } from '../../styles /defaultStyles.tsx';
+import { defaultStyles } from '../../styles/defaultStyles.tsx';
 import { colors, fontSize, screenPadding } from '../../constants/Tokens.ts';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useActiveTrack } from 'react-native-track-player';

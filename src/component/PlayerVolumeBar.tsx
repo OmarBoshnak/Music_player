@@ -2,7 +2,7 @@ import { View, ViewProps } from 'react-native';
 import { useSharedValue } from 'react-native-reanimated';
 import { colors } from '../constants/Tokens.ts';
 import { Slider } from 'react-native-awesome-slider';
-import { utilsStyles } from '../styles /defaultStyles.tsx';
+import { utilsStyles } from '../styles/defaultStyles.tsx';
 import { useTrackPlayerVolume } from '../hooks/useTrackPlayerVolume.tsx';
 import FontAwesome6 from 'react-native-vector-icons/FontAwesome6';
 
