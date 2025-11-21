@@ -5,7 +5,7 @@ import { RootStackParamList, Routes } from './Routes.tsx';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import SongsScreen from '../screen/songs/SongsScreen.tsx';
 import FavoritesScreen from '../screen/favorites/FavoritesScreen.tsx';
-import PlaylistScreen from '../screen/playlist/PlayListScreen.tsx';
+import PlaylistScreen from '../screen/playlist/PlaylistScreen.tsx';
 import ArtistScreen from '../screen/artist/ArtistScreen.tsx';
 import { colors, fontSize } from '../constants/Tokens.ts';
 import { BlurView } from '@react-native-community/blur';

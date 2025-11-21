@@ -7,7 +7,7 @@ import {
 } from 'react-native';
 import { useActiveTrack } from 'react-native-track-player';
 import { unknownTrackImageUrl } from '../constants/Images.ts';
-import { defaultStyles } from '../styles /defaultStyles.tsx';
+import { defaultStyles } from '../styles/defaultStyles.tsx';
 import { PlayPauseButton, SkipToNextButton } from './PlayerControls.tsx';
 import { useLastActiveTrack } from '../hooks/useLastActiveTrack.tsx';
 import { MovingText } from './MovingText.tsx';
