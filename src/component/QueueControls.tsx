@@ -5,7 +5,7 @@ import {
   View,
   ViewProps,
 } from 'react-native';
-import { defaultStyles } from '../styles /defaultStyles.tsx';
+import { defaultStyles } from '../styles/defaultStyles.tsx';
 import { colors } from '../constants/Tokens.ts';
 import TrackPlayer, { Track } from 'react-native-track-player';
 import FontAwesome6 from 'react-native-vector-icons/FontAwesome6';

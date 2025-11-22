@@ -10,7 +10,7 @@ export const Routes = {
 export type RootStackParamList = {
   [Routes.Tabs]: undefined;
   [Routes.SongsScreen]: undefined;
-  [Routes.ArtistScreen]: undefined;
+  [Routes.ArtistScreen]: { name: string };
   [Routes.PlaylistScreen]: undefined;
   [Routes.FavoritesScreen]: undefined;
   [Routes.PlayerScreen]: undefined;

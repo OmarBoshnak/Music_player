@@ -4,7 +4,7 @@ import TrackPlayer, { useProgress } from 'react-native-track-player';
 import { useSharedValue } from 'react-native-reanimated';
 import { formatSecondsToMinute } from '../helper/miscellaneous.ts';
 import { colors, fontSize } from '../constants/Tokens.ts';
-import { defaultStyles, utilsStyles } from '../styles /defaultStyles.tsx';
+import { defaultStyles, utilsStyles } from '../styles/defaultStyles.tsx';
 
 export const PlayerProgressBar = ({ style }: ViewProps) => {
   const { duration, position } = useProgress(250);

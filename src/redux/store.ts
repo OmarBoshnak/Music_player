@@ -7,6 +7,13 @@ export const store = configureStore({
     library: libraryReducer,
     queue: queueReducer,
   },
+  middleware: getDefaultMiddleware =>
+    getDefaultMiddleware({
+      serializableCheck: {
+        ignoredActions: [],
+        ignoredPaths: [],
+      },
+    }),
 });
 
 export type RootState = ReturnType<typeof store.getState>;

@@ -5,7 +5,10 @@ import { RootStackParamList, Routes } from './Routes.tsx';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import SongsScreen from '../screen/songs/SongsScreen.tsx';
 import FavoritesScreen from '../screen/favorites/FavoritesScreen.tsx';
-import PlaylistScreen from '../screen/playlist/PlayListScreen.tsx';
+import {
+  PlaylistDetailScreen,
+  PlaylistsListScreen,
+} from '../screen/playlist/PlayListScreen.tsx';
 import ArtistScreen from '../screen/artist/ArtistScreen.tsx';
 import { colors, fontSize } from '../constants/Tokens.ts';
 import { BlurView } from '@react-native-community/blur';
@@ -84,7 +87,7 @@ export const TabNavigation = () => {
         />
         <Tab.Screen
           name={Routes.PlaylistScreen}
-          component={PlaylistScreen}
+          component={PlaylistStack}
           options={{
             headerShown: false,
             tabBarIcon: ({ color }) => (
@@ -107,7 +110,7 @@ export const TabNavigation = () => {
 
         <Tab.Screen
           name={Routes.ArtistScreen}
-          component={ArtistScreen}
+          component={ArtistStack}
           options={{
             headerShown: false,
             tabBarIcon: ({ color }) => (
@@ -167,5 +170,49 @@ const FavoritesStack = () => {
       />
       {/* Add more screens here if needed */}
     </StackForFavorites.Navigator>
+  );
+};
+
+const StackForArtist = createNativeStackNavigator();
+
+const ArtistStack = () => {
+  return (
+    <StackForArtist.Navigator screenOptions={{ ...StackScreenWithSearchBar }}>
+      <StackForArtist.Screen
+        name={Routes.ArtistScreen}
+        component={ArtistScreen}
+        options={{ headerTitle: 'Artists' }}
+      />
+    </StackForArtist.Navigator>
+  );
+};
+
+const StackForPlaylists = createNativeStackNavigator();
+
+const PlaylistStack = () => {
+  return (
+    <StackForPlaylists.Navigator>
+      <StackForPlaylists.Screen
+        name="Playlists"
+        component={PlaylistsListScreen}
+        options={{
+          ...StackScreenWithSearchBar,
+          headerTitle: 'Playlists',
+        }}
+      />
+
+      <StackForPlaylists.Screen
+        name="PlaylistDetail"
+        component={PlaylistDetailScreen}
+        options={{
+          headerTitle: '',
+          headerBackVisible: true,
+          headerStyle: {
+            backgroundColor: colors.background,
+          },
+          headerTintColor: colors.primary,
+        }}
+      />
+    </StackForPlaylists.Navigator>
   );
 };
